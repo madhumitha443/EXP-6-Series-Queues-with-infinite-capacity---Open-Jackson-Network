@@ -14,6 +14,7 @@ Theory
 Procedure:
 
 <img width="967" height="215" alt="image" src="https://github.com/user-attachments/assets/9d70a0c1-2983-45e8-a462-9e843394d6b2" />
+
 PROGRAM:
  ~~~ 
   arr_time=float(input("Enter the mean inter arrival time of objects from Feeder (in secs): "))
@@ -54,6 +55,7 @@ PROGRAM:
       print("Warning! Objects Over flow will happen in the conveyor")
   print("----------------------------------------------------------------------")
 ~~~
+
 OUTPUT:
 
 <img width="1023" height="405" alt="image" src="https://github.com/user-attachments/assets/ba9e81ae-dfd2-412c-8848-1631be6121ef" />
